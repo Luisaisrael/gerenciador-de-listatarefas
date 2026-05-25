@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="text-center text-white py-2 mb-3" style="background-color: #4caf50">
+      <h5 class="m-0">Atualiza Tarefa</h5>
+    </div>
+
+    <div class="container">
+      <div class="mb-3">
+        <label class="form-label">Nome</label>
+        <input type="text" class="form-control" [(ngModel)]="tarefa.nome" name="nome" />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Prioridade</label>
+        <select class="form-select" [(ngModel)]="tarefa.prioridade" name="prioridade">
+          <option value="Alto">Alto</option>
+          <option value="Médio">Médio</option>
+          <option value="Baixo">Baixo</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Data limite</label>
+        <input type="date" class="form-control" [(ngModel)]="tarefa.data" name="data" />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Categoria</label>
+        <input
+          type="text"
+          class="form-control mb-2"
+          [(ngModel)]="tarefa.categoria"
+          name="categoria"
+        />
+        <button
+          class="btn btn-outline-secondary btn-sm me-2"
+          (click)="selecionarCategoria('domestico')"
+        >
+          domestico
+        </button>
+        <button
+          class="btn btn-outline-secondary btn-sm me-2"
+          (click)="selecionarCategoria('pessoal')"
+        >
+          pessoal
+        </button>
+        <button class="btn btn-outline-secondary btn-sm" (click)="selecionarCategoria('trabalho')">
+          trabalho
+        </button>
+      </div>
+
+      <button class="btn btn-warning" (click)="atualizar()">Atualizar</button>
+    </div>
+  </body>
+</html>

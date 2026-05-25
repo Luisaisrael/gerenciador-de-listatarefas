@@ -57,3 +57,6 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## anotacoes luisa conceitos
+O Bootstrap funciona por classes CSS prontas — você não precisa escrever CSS, só adiciona o nome da classe no elemento e ele já vem estilizado.

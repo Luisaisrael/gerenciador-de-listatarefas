@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container mt-3">
+      <div class="d-flex justify-content-end mb-3">
+        <button class="btn btn-success btn-sm" (click)="adicionar()">Adicionar &#43;</button>
+      </div>
+
+      <div *ngFor="let tarefa of tarefas" class="card mb-3 shadow-sm"> <!-- Exibe cada tarefa em um card -->
+        <div class="card-body">
+          <p class="fw-bold text-success mb-1">{{ tarefa.prioridade | uppercase }}</p>
+          <p class="mb-1">&#9679; {{ tarefa.nome }}</p>
+          <p class="text-muted mb-2">
+            <small>Vencimento {{ tarefa.data | date: 'EEEE, MMMM dd, yyyy' }}</small>
+          </p>
+          <button class="btn btn-warning btn-sm me-2" (click)="editar(tarefa.id)">
+            Editar &#9998;
+          </button>
+          <button class="btn btn-danger btn-sm" (click)="deletar(tarefa.id)">
+            Deletar &#128465;
+          </button>
+        </div>
+      </div>
+
+      <div *ngIf="tarefas.length === 0" class="text-center text-muted mt-5">
+        <p class="fs-3">Nenhuma tarefa cadastrada.</p> <!--tamanho fonte -->
+      </div>
+    </div>
+  </body>
+</html>

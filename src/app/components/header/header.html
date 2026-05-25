@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <nav class="navbar" style="background-color: #4caf50;">
+  <div class="container-fluid">
+    <span class="navbar-brand text-white fw-bold">Tarefas NG</span>
+    <span class="text-white">&#9776;</span>
+  </div>
+</nav>
+<br>
+<div class="text-center text-white py-2" style="background-color: #4caf50;">
+  <h5 class="m-0">Tarefas - {{ dataAtual | date:'EEEE, dd \'de\' MMMM \'de\' yyyy' : '' : 'pt-BR' }}</h5>
+</div>
+  
+</body>
+</html>
